@@ -22,7 +22,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "drsanjay-wp.studiosentientdemo.com",
+        hostname: "app.sanjaysonar.com",
         pathname: "/wp-content/uploads/**",
       },
     ],

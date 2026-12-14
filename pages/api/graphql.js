@@ -1,6 +1,6 @@
 const WORDPRESS_GRAPHQL_URL =
     process.env.WORDPRESS_GRAPHQL_URL ||
-    "https://drsanjay-wp.studiosentientdemo.com/graphql";
+    "https://app.sanjaysonar.com/graphql";
 
 export default async function handler(req, res) {
     if (req.method !== "POST") {
